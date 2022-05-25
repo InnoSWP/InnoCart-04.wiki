@@ -4,4 +4,5 @@ An application that connects Innopolis residents (Shoppers) with people movign a
 
 ## Technolohy stack:
 * Django
+* Django Rest Framework
 * Flutter
