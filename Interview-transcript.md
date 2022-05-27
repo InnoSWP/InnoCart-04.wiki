@@ -58,6 +58,22 @@ Registration of users:
 
 As an angel:
 after sent request customer will confirm or reject
+Each cutomer have list of previous orders
+
+MIT License and public repo 
+
+
+list of orders, you can accept any
+
+
+you can be customer and the angel
+
+Limits:
+for 
+
+
+# We need to get the prototype by the next week
+
 
 
 
