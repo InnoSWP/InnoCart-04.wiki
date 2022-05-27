@@ -1,3 +1,5 @@
+https://docs.google.com/document/d/1q1zIP2-ET2pKdrTv9AvbbQFwYVYlB89X5Ax4eJiAnKk/edit?usp=sharing
+
 # HitchHiker
 ![image](https://user-images.githubusercontent.com/42595614/170759793-0a367b41-9b52-4939-86c4-0273e8c2d8f9.png)
 
