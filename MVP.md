@@ -1,6 +1,6 @@
 # What our MVP contains?
 * Django backend
-* Flatter frontend
+* Flutter frontend
 * Database
 
 ## UI interface
