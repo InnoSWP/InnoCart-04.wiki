@@ -11,9 +11,9 @@ The main goal for the first week is to make MVP (minimum viable product) that is
   6. customer and deliveryman set a rating to each other
 - UI for customers and for deliverymen
   - Customer
-    - Ability to add a order of delivering (specifies the photo of product, description and address)
+    - Ability to add an order of delivering (specifies the photo of product, description and address)
     - Ability to view list of deliverymen who want to perform the order
-    - Ability to chose the deliverymen from the list
+    - Ability to choose the deliverymen from the list
     - Ability to see the profile of deliveryman before choosing him
       (pictures, name, rating)
     - Ability to see the profile of deliveryman after choosing him
